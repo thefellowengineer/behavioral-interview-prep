@@ -18,7 +18,7 @@ Practice behavioral interviews with your own stories. Built for software enginee
 
 ## Getting started
 
-Ask Claude something like "help me prepare for a behavioral interview". It asks where you're starting from (a workbook from a past session, your own story notes or catalog in any format, or nothing yet) and your target level, then gets you practicing. If you already keep a catalog, it reads it but never changes your file.
+Ask Claude something like "help me prepare for a behavioral interview", "give me a mock behavioral interview" or "help me with my STAR stories". It asks where you're starting from (a workbook from a past session, your own story notes or catalog in any format, or nothing yet) and your target level, then gets you practicing. If you already keep a catalog, it reads it but never changes your file.
 
 Your workbook stays in your Claude account. In a later chat, just point Claude to it. No need to re-upload.
 

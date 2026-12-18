@@ -1,6 +1,6 @@
 ---
 name: behavioral-interview-prep
-description: Behavioral interview practice built on the candidate's own stories. Use when someone wants to prepare for a behavioral interview, turn their experiences or notes into a story catalog (CARL or STAR), practice telling stories out loud, run a mock behavioral interview, drill which story fits which question, or check their progress across practice sessions.
+description: "Behavioral interview practice built on the candidate's own stories. Use when someone wants to prepare or practice for a behavioral interview, for example \"help me prep for my behavioral interview\", \"practice behavioral questions with me\", \"give me a mock behavioral interview\", \"how do I answer tell me about a time...\" or \"help me with my STAR stories\". Covers turning experiences, notes or an existing story catalog into a STAR or CARL story bank, preparing \"tell me about yourself\" and \"why this company\" answers, practicing telling stories out loud, running a mock behavioral interview, drilling which story fits which question, and checking progress across practice sessions."
 ---
 
 # Behavioral Interview Prep
