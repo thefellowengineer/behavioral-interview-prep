@@ -1,0 +1,20 @@
+{
+  "name": "fellow-engineer-behavioral-interview-prep",
+  "displayName": "Behavioral Interview Practice",
+  "version": "0.1.0",
+  "license": "CC-BY-4.0",
+  "description": "Behavioral interview practice for software engineers, built on your own stories: turns any story notes into a CARL or STAR story bank, then helps you practice story selection and delivery out loud, with mock interviews and follow-up questions, estimated timing and a practice log.",
+  "author": {
+    "name": "Tamanna Gupta | The Fellow Engineer"
+  },
+  "keywords": [
+    "behavioral interview",
+    "mock interview",
+    "interview practice",
+    "STAR",
+    "CARL",
+    "story bank",
+    "big tech",
+    "software engineer"
+  ]
+}
